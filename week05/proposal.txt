@@ -1,0 +1,55 @@
+CSE 111 Proposal for a Student Chosen Program
+
+    (This is a proposal. All proposals are written with our best
+    knowledge at the beginning of a project. As we progress from the
+    beginning to the end of a project, we gain more knowledge, and we
+    change some of our proposed ideas. This is part of completing any
+    project and is fine.  However, we still must write a proposal so
+    that our teachers or supervisors know what we intend to do. Please
+    answer each of the following questions to the best of your
+    knowledge.)
+
+1. What is the title of your program?
+    Database retriever 
+
+2. What real-world problem will your program address or help to solve?
+    The Database retriever will retrieve data from MySQL, then will store the data retrieved
+    into a csv file. This can be used to automatically generate reports of a specific data
+    and to email it to data analyst.
+
+3. What will you learn from developing this program?
+    I will learn how to retrieve the data and what potential uses this will have
+    for next projects and programs. Today's world is surrounded by databases, it
+    will be crucial understand how to manipulate and manage them.
+
+4. What Python modules will your program use?
+    I will use "mysql.connector", "mysql", "csv", "sys" and "re"
+
+    (Some examples are: csv, datetime, functools, matplotlib, math,
+    pandas, pytest, random, requests, and tkinter.)
+
+5. List the names of functions you will need?
+    1. main()
+    2. connect_server(**user_data)
+    3. select_clause(columns)
+    4. where_clause(conditions)
+    5. get_conditions()
+    6. conect_execute(sql_query, query_values, filename="query_result.csv")
+    7. retrieve_data(table_name, columns, conditions=None, filename="query_result.csv")
+    8. convert_into_csv(data, headers, filename="query_result.csv")
+
+    (Remember that the most reusable functions don't get user input and
+    don't print results but instead have parameters and return a result.
+    Functions that get user input and print results are important and do
+    useful work but are not easily reusable.)
+
+    (Remember also that it's hard to test functions that get user input
+    and print results. It's easy to test functions that don't get user
+    input and don't print results but instead have parameters and return
+    a result. Therefore, you should write most of your program functions
+    to have parameters and return a result.)
+
+6. List the names of the test functions you will write.
+    1. def test_connect_server_success(mock_connect)
+    2. test_select_clause_valid_input()
+    3. test_select_clause_invalid_input()
